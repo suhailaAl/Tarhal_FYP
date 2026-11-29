@@ -4,6 +4,10 @@ Tarhal is a web platform that helps tourists plan trips in Oman and lets tourism
 
 Final Year Project, B.Sc. in Computer Science, Sultan Qaboos University (Fall 2024).
 
+## Demo
+
+Watch the demo: [Tarhal demo (Google Drive)](https://drive.google.com/file/d/1tyIvHkZG6VWkNQiPt4HXo9nHs_De6D0n/view?usp=sharing)
+
 ## Features
 
 **Tourists**
@@ -41,4 +45,6 @@ C#, ASP.NET Core MVC (.NET 8), Entity Framework Core, SQL Server, ML.NET, Google
    ```
    Then open https://localhost:7267.
 
+## Team
 
+Rayyan Sami Al Ismaili, Ghaidaa Al Rawahi, Suhaila Al Rashdi
