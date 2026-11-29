@@ -41,8 +41,4 @@ C#, ASP.NET Core MVC (.NET 8), Entity Framework Core, SQL Server, ML.NET, Google
    ```
    Then open https://localhost:7267.
 
-## Team
 
-Rayyan Sami Al Ismaili, Ghaidaa Al Rawahi, Suhaila Al Rashdi
-
-Supervisor: Dr. Abdullah Al Hamadani
